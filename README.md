@@ -12,6 +12,10 @@
 Vestring S, Veleanu M, Conde Perez M, Schuberth LE, Bronnec M, Li A, et al. "The NMDA receptor subunit GluN2D is a potential target for rapid antidepressant action". *Nature Communications* 16, article 10613 (2025).
 DOI: [10.1038/s41467-025-66774-w](https://doi.org/10.1038/s41467-025-66774-w) · Europe PMC: [PMC12660997](https://europepmc.org/article/PMC/PMC12660997)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data file (`41467_2025_66774_MOESM4_ESM.xlsx`) has one sheet per figure. Sheet `S2` starts with a block labelled `S2b`: "Raw data (pA)" for 12 "Interneurons" (columns `Cell1`-`Cell12`, sheet columns C-N) and 11 "Pyramidal cells" (sheet columns Y-AI), each with 10 rows for each of five conditions (Control, 1 NAB, 5 NAB, 20 NAB, DAPV), plus a "Means" table per cell and condition. The CSVs in this repository transcribe the raw block (columns prefixed `IN` / `PC`), the means and the Fig. 1d values (sheet `Figure 1`).
@@ -188,7 +192,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "Funding: Berta-Ottenstein-Program for Clinician Scientists, Faculty of Medicine, University of Freiburg, Germany, personal scholarship (S.V.). Medical Research Foundation, France (FRM) grant AJE201912009450 (T.S.). University of Strasbourg Institute of Advanced Study (USIAS) grant 2020-035 (T.S.). The German Research Foundation (DFG) grants SE2666/2-1 (T.S., C.N.) and NO370/7-1 (C.N.). Centre National de la Recherche Scientifique, France, grant CNRS UPR3212 (T.S.). GO-Bio-initial grants INNOVADE 16LW0223 and 16LW0455 (C.N.) were obtained from the German Federal Ministry for Education and Research (BMBF)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
